@@ -1060,6 +1060,16 @@
     opacity: 0.72 !important;
   }
 
+  .elementor-element-73fdcc66 .elementor-background-video-container iframe {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    width: 100% !important;
+    height: 100% !important;
+    transform: translate(-50%, -50%) scale(2.25) !important;
+    transform-origin: center center !important;
+  }
+
   .e-con:has(> .elementor-background-video-container) {
     position: relative !important;
     overflow: hidden !important;
@@ -1334,6 +1344,15 @@
     color: #475569 !important;
     line-height: 1.4 !important;
   }
+
+  /* Clean spacing between icon and heading in About Us feature cards */
+  .elementor-element-429a7066 .elementor-widget-icon-box .elementor-icon-box-icon {
+    margin-bottom: 16px !important;
+  }
+
+  .elementor-element-429a7066 .elementor-widget-icon-box .elementor-icon-box-title {
+    margin-bottom: 8px !important;
+  }
 }
 
 /* ============================================================
@@ -1368,7 +1387,8 @@ iframe {
     background: linear-gradient(180deg, #0b1c38 0%, #12294d 100%) !important;
     border-bottom: 1px solid rgba(203, 176, 104, 0.35) !important;
     padding: 10px 16px !important;
-    min-height: 62px !important;
+    min-height: 60px !important;
+    height: auto !important;
     z-index: 999 !important;
   }
 
@@ -1380,6 +1400,8 @@ iframe {
     justify-content: space-between !important;
     flex-wrap: nowrap !important;
     width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
     padding: 0 !important;
     margin: 0 !important;
     border: 0 !important;
@@ -1887,6 +1909,20 @@ iframe {
     text-decoration: none !important;
     white-space: nowrap !important;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  }
+
+  /* About Us "Your Trust, Our Commitment" Balanced 2-Column Layout */
+  .elementor-element-429a7066 > .e-con-inner {
+    display: grid !important;
+    grid-template-columns: 1.1fr 0.9fr !important;
+    gap: 40px !important;
+    align-items: center !important;
+    max-width: 1240px !important;
+    margin: 0 auto !important;
+  }
+
+  .elementor-element-429a7066 .elementor-element-50f9f3d8 {
+    width: 100% !important;
   }
 }
 

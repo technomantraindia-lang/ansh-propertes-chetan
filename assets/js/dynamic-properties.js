@@ -390,6 +390,52 @@
     });
   }
 
+  function initBackgroundVideoAutoplay() {
+    const kickPlay = (iframe) => {
+      if (!iframe || !iframe.contentWindow) return;
+      try {
+        iframe.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'mute', args: [] }), '*');
+        iframe.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'playVideo', args: [] }), '*');
+      } catch {}
+    };
+
+    const wireIframe = (iframe) => {
+      if (!iframe || iframe.dataset.anshAutoplayWired === '1') return;
+      iframe.dataset.anshAutoplayWired = '1';
+      if (iframe.src && iframe.src.includes('youtube.com/embed/')) {
+        let s = iframe.src;
+        if (!s.includes('autoplay=1')) s += (s.includes('?') ? '&' : '?') + 'autoplay=1';
+        if (!s.includes('mute=1')) s += '&mute=1';
+        if (!s.includes('playsinline=1')) s += '&playsinline=1';
+        if (!s.includes('enablejsapi=1')) s += '&enablejsapi=1';
+        if (s !== iframe.src) iframe.src = s;
+      }
+      iframe.addEventListener('load', () => {
+        kickPlay(iframe);
+        setTimeout(() => kickPlay(iframe), 600);
+      });
+      kickPlay(iframe);
+    };
+
+    const wireVideo = (vid) => {
+      if (!vid || vid.dataset.anshAutoplayWired === '1') return;
+      vid.dataset.anshAutoplayWired = '1';
+      vid.muted = true;
+      vid.playsInline = true;
+      vid.setAttribute('muted', '');
+      vid.setAttribute('playsinline', '');
+      if (vid.paused) vid.play().catch(() => {});
+    };
+
+    document.querySelectorAll('.elementor-background-video-container iframe').forEach(wireIframe);
+    document.querySelectorAll('.elementor-background-video-hosted').forEach(wireVideo);
+    const obs = new MutationObserver(() => {
+      document.querySelectorAll('.elementor-background-video-container iframe').forEach(wireIframe);
+      document.querySelectorAll('.elementor-background-video-hosted').forEach(wireVideo);
+    });
+    obs.observe(document.body, { childList: true, subtree: true });
+  }
+
   async function init() {
     try {
       let cachedHash = '';
@@ -400,6 +446,7 @@
 
       loadLatestUpdates();
       initVideoSoundToggle();
+      initBackgroundVideoAutoplay();
 
       if (window.location.protocol !== 'file:') {
         const res = await fetch('backend/api/properties.php', { cache: 'no-store' });
