@@ -427,10 +427,32 @@
       if (vid.paused) vid.play().catch(() => {});
     };
 
+    document.querySelectorAll('.elementor-element-73fdcc66 .elementor-background-video-embed').forEach((embed) => {
+      if (!embed.querySelector('iframe')) {
+        const ifr = document.createElement('iframe');
+        ifr.src =
+          'https://www.youtube.com/embed/4jnzf1yj48M?autoplay=1&mute=1&controls=0&playsinline=1&rel=0&loop=1&playlist=4jnzf1yj48M&start=12&end=20&enablejsapi=1';
+        ifr.setAttribute('allow', 'autoplay; encrypted-media');
+        ifr.setAttribute('frameborder', '0');
+        embed.appendChild(ifr);
+      }
+    });
+
     document.querySelectorAll('.elementor-background-video-container iframe').forEach(wireIframe);
     document.querySelectorAll('.elementor-background-video-hosted').forEach(wireVideo);
     const obs = new MutationObserver(() => {
-      document.querySelectorAll('.elementor-background-video-container iframe').forEach(wireIframe);
+      document.querySelectorAll('.elementor-element-73fdcc66 .elementor-background-video-embed').forEach((embed) => {
+      if (!embed.querySelector('iframe')) {
+        const ifr = document.createElement('iframe');
+        ifr.src =
+          'https://www.youtube.com/embed/4jnzf1yj48M?autoplay=1&mute=1&controls=0&playsinline=1&rel=0&loop=1&playlist=4jnzf1yj48M&start=12&end=20&enablejsapi=1';
+        ifr.setAttribute('allow', 'autoplay; encrypted-media');
+        ifr.setAttribute('frameborder', '0');
+        embed.appendChild(ifr);
+      }
+    });
+
+    document.querySelectorAll('.elementor-background-video-container iframe').forEach(wireIframe);
       document.querySelectorAll('.elementor-background-video-hosted').forEach(wireVideo);
     });
     obs.observe(document.body, { childList: true, subtree: true });

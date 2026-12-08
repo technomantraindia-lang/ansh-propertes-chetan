@@ -1924,6 +1924,120 @@ iframe {
   .elementor-element-429a7066 .elementor-element-50f9f3d8 {
     width: 100% !important;
   }
+
+  /* Homepage Desktop "Your Dream Property Awaits" Full-Bleed Video + Overlapping 3 Cards */
+  .elementor-element-73fdcc66 {
+    position: relative !important;
+    overflow: hidden !important;
+    min-height: 540px !important;
+  }
+
+  .elementor-element-73fdcc66::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(12, 18, 28, 0.44);
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .elementor-element-73fdcc66 .elementor-background-video-container {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    overflow: hidden !important;
+    z-index: 0 !important;
+    pointer-events: none !important;
+  }
+
+  .elementor-element-73fdcc66 .elementor-background-video-embed,
+  .elementor-element-73fdcc66 .elementor-background-video-container iframe {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    width: 100vw !important;
+    height: 56.25vw !important;
+    min-height: 100% !important;
+    min-width: 177.77vh !important;
+    transform: translate(-50%, -50%) scale(1.18) !important;
+    border: 0 !important;
+    pointer-events: none !important;
+  }
+
+  .elementor-element-73fdcc66 > .e-con-inner,
+  .elementor-element-73fdcc66 .elementor-element-7375ab1f {
+    position: relative !important;
+    z-index: 3 !important;
+  }
+
+  .elementor-element-6e96879e {
+    position: relative !important;
+    z-index: 5 !important;
+    margin-top: 0 !important;
+  }
+
+  .elementor-element-6e96879e .elementor-element-15f70f88 {
+    margin-top: -85px !important;
+    background: #ffffff !important;
+    border-radius: 16px 16px 0 0 !important;
+    padding: 14px !important;
+    box-shadow: 0 -6px 30px rgba(15, 23, 42, 0.12) !important;
+  }
+}
+
+/* ============================================================
+   EMI Calculator Clean Responsive Luxury Design
+   ============================================================ */
+#emi-calculator .ansh-hero-header,
+.elementor-element-6ac2878 .ansh-hero-header {
+  display: none !important;
+}
+
+#emi-calculator {
+  max-width: 980px !important;
+  margin: 0 auto !important;
+  padding: 24px 16px !important;
+  font-family: 'Mulish', 'Inter', sans-serif !important;
+  box-sizing: border-box !important;
+}
+
+#emi-calculator .input-row,
+#emi-calculator .inputs-container {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+}
+
+#emi-calculator .input-box {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-top: 3px solid #cbb068 !important;
+  border-radius: 14px !important;
+  padding: 18px 16px !important;
+  box-shadow: 0 6px 20px rgba(20, 43, 77, 0.05) !important;
+}
+
+#emi-calculator .result-box,
+#emi-calculator .emi-results {
+  background: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  border-left: 4px solid #142b4d !important;
+  border-radius: 14px !important;
+  padding: 18px 20px !important;
+  margin-top: 18px !important;
+}
+
+#emi-calculator canvas {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+@media (max-width: 767px) {
+  #emi-calculator .input-row,
+  #emi-calculator .inputs-container {
+    grid-template-columns: 1fr !important;
+  }
 }
 
 @media (max-width: 1024px) {
