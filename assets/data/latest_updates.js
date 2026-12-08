@@ -1,0 +1,1 @@
+window.__ANSH_LATEST_UPDATES__ = [{"id":1,"title":"Ansh Properties Project Showcase","youtube_url":"https://www.youtube.com/watch?v=XHOmBV4js_E","video_id":"XHOmBV4js_E","status":"active","created_at":"2026-12-07 15:46:50"}];

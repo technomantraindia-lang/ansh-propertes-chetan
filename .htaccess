@@ -1,0 +1,14 @@
+DirectoryIndex index.html index.php
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Block direct web access to backend internals & SQL schema
+  RewriteRule ^backend/(app|storage|database)(/|$) - [F,L,NC]
+  RewriteRule ^backend/router\.php$ - [F,L,NC]
+
+  # Clean /admin URLs mapped internally to backend/admin/ without exposing /backend in URL bar
+  RewriteRule ^admin/?$ admin/login.php [R=302,L,NC]
+  RewriteRule ^admin/(index\.php|login\.php|edit\.php|logout\.php|style\.css)$ backend/admin/$1 [L,NC]
+</IfModule>

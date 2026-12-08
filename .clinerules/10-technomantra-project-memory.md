@@ -1,0 +1,227 @@
+# Technomantra Project Memory
+
+> This is a persistent locator map, not a claim that file contents are current. Read each target only once per task and rely on normal invalidation after edits.
+
+- Workspace: anshproperti
+- Technology: HTML/CSS/JavaScript
+- Active file at refresh: index.html
+- Local code graph: 139 files · 11 edges · 0 matched flows
+- Refreshed: 2026-12-08T04:32:41.104Z
+
+## Framework Intelligence (V4.7.8)
+- Profiles: html-static
+
+### Entry / bootstrap candidates
+- index.html
+
+### Frontend API contracts
+- assets/js/dynamic-properties.js: GET /backend/api/latest_updates.php
+- assets/js/dynamic-properties.js: GET /backend/api/properties.php
+- assets/js/enquiry-popup.js: POST /submit
+- assets/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js: GET /${elementorProFrontend.config.urls.rest}elementor-pro/v1/refresh-loop
+- assets/wp-content/plugins/elementor-pro/assets/js/search.3db30c59360e14bb4448.bundle.min.js: GET /${elementorProFrontend.config.urls.rest}elementor-pro/v1/refresh-search
+- assets/wp-content/plugins/elementor-pro/assets/js/video-playlist.af20fd9fd8778929829e.bundle.min.js: GET /api/v2/video
+
+### Frontend routes
+- backend/router.php
+
+### Styles
+- assets/wp-content/plugins/custom-twitter-feeds-pro/css/ctf-styles.min.css
+- assets/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-grow.min.css
+- assets/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-shrink.min.css
+- assets/wp-content/plugins/elementor/assets/lib/animations/styles/rollIn.min.css
+- assets/wp-content/plugins/elementskit-lite/widgets/init/assets/css/widget-styles.css
+- assets/wp-content/plugins/metform/public/assets/css/style.css
+- assets/wp-content/plugins/metform/public/assets/lib/cute-alert/style.css
+- assets/wp-content/plugins/reviews-feed/assets/css/sbr-styles.min.css
+- assets/wp-content/plugins/sticky-buttons/public/assets/css/style.min.css
+- assets/wp-content/themes/hello-elementor/assets/css/header-footer.css
+- assets/wp-content/themes/hello-elementor/assets/css/reset.css
+- assets/wp-content/themes/hello-elementor/assets/css/theme.css
+
+## Recently edited files
+- None recorded yet
+
+## High-value project files
+- index.html
+- assets/wp-content/plugins/custom-twitter-feeds-pro/css/ctf-styles.min.css
+- assets/wp-content/plugins/elementor-pro/assets/js/woocommerce-checkout-page.943b06275712cd4b96a5.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-grow.min.css
+- assets/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-shrink.min.css
+- assets/wp-content/plugins/elementor/assets/lib/animations/styles/rollIn.min.css
+- assets/wp-content/plugins/elementskit-lite/widgets/init/assets/css/widget-styles.css
+- assets/wp-content/plugins/metform/public/assets/css/style.css
+- assets/wp-content/plugins/metform/public/assets/lib/cute-alert/style.css
+- assets/wp-content/plugins/reviews-feed/assets/css/sbr-styles.min.css
+- assets/wp-content/plugins/sticky-buttons/public/assets/css/style.min.css
+- assets/wp-content/themes/hello-elementor/assets/css/header-footer.css
+- assets/wp-content/themes/hello-elementor/assets/css/reset.css
+- assets/wp-content/themes/hello-elementor/assets/css/theme.css
+- assets/wp-content/themes/hello-elementor/assets/js/hello-frontend.js
+- backend/admin/style.css
+- backend/app/Config.php
+- backend/router.php
+- sample-page.html
+- .clinerules/05-technomantra-execution-mode.md
+- .clinerules/06-technomantra-developer-mode.md
+- .clinerules/07-technomantra-eco-execution.md
+- .clinerules/08-technomantra-task-watchdog.md
+- .clinerules/09-technomantra-multitask-isolation.md
+- .clinerules/10-technomantra-project-memory.md
+- .clinerules/11-technomantra-code-knowledge.md
+- .clinerules/11-technomantra-patch-index.md
+- .clinerules/12-technomantra-task-capsules.md
+- .clinerules/13-technomantra-runtime-price-optimizer.md
+- .clinerules/14-technomantra-adaptive-cost-optimizer.md
+- .clinerules/15-technomantra-fast-coding-engine.md
+- .clinerules/90-technomantra-selected-agent.md
+- .technomantra/workspace-index.json
+- .vscode/settings.json
+- about-us-2.html
+- about-us.html
+- assets/css/dynamic-properties.css
+- assets/data/latest_updates.js
+- assets/data/latest_updates.json
+- assets/data/properties.js
+- assets/data/properties.json
+- assets/external/cdn.jsdelivr.net/npm/chart.js
+- assets/external/cdn.trustindex.io/assets/icon/feed/comment-e-icon.svg
+- assets/external/cdn.trustindex.io/assets/icon/feed/facebook-share-icon.svg
+- assets/external/cdn.trustindex.io/assets/icon/feed/like-e-icon.svg
+- assets/external/cdn.trustindex.io/assets/icon/feed/photos-f-icon.svg
+- assets/external/cdn.trustindex.io/assets/icon/feed/videos-f-icon.svg
+- assets/external/cdn.trustindex.io/assets/platform/Facebook/icon-feed.svg
+- assets/external/cdn.trustindex.io/assets/platform/Google/icon-feed.svg
+- assets/external/cdn.trustindex.io/assets/platform/Instagram/icon-feed.svg
+- assets/external/cdn.trustindex.io/assets/platform/Linkedin/icon-feed.svg
+- assets/external/cdn.trustindex.io/assets/platform/Pinterest/icon-feed.svg
+- assets/external/cdn.trustindex.io/assets/platform/Tiktok/icon-feed.svg
+- assets/external/cdn.trustindex.io/assets/platform/Twitter/icon-feed.svg
+- assets/external/cdn.trustindex.io/assets/platform/Vimeo/icon-feed.svg
+- assets/external/cdn.trustindex.io/assets/platform/Youtube/icon-feed.svg
+- assets/external/cdn.trustindex.io/loader-feed.js
+- assets/js/dynamic-properties.js
+- assets/js/enquiry-popup.js
+- assets/wp-content/plugins/chaty-pro/css/chaty-front.min.css
+- assets/wp-content/plugins/chaty-pro/js/cht-front-script.min.js
+- assets/wp-content/plugins/custom-twitter-feeds-pro/js/ctf-scripts.min.js
+- assets/wp-content/plugins/elementor-pro/assets/css/conditionals/popup.min.css
+- assets/wp-content/plugins/elementor-pro/assets/css/conditionals/transitions.min.css
+- assets/wp-content/plugins/elementor-pro/assets/css/modules/motion-fx.min.css
+- assets/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css
+- assets/wp-content/plugins/elementor-pro/assets/css/widget-carousel-module-base.min.css
+- assets/wp-content/plugins/elementor-pro/assets/css/widget-form.min.css
+- assets/wp-content/plugins/elementor-pro/assets/css/widget-nested-carousel.min.css
+- assets/wp-content/plugins/elementor-pro/assets/css/widget-posts.min.css
+- assets/wp-content/plugins/elementor-pro/assets/js/0726b2d81686a5392236.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/ajax-pagination.55e86e9100bc317aeb0b.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/animated-headline.588a0449647bd4f113f3.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/archive-posts.16a93245d08246e5e540.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/carousel.3620fca501cb18163600.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/code-highlight.d86022c8668c4b072592.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/contact-buttons-var-10.0dc9f4c9e85e7c4baa3a.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/contact-buttons.33ec3b540b7caec4d0f5.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/countdown.0e9e688751d29d07a8d3.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js
+
+## Additional indexed files
+- assets/wp-content/plugins/elementor-pro/assets/js/floating-bars-var-2.1a487dc027431fb485cd.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/floating-bars-var-3.acd1ad79ebb515e353c9.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/form.5fb35271b8ba3fb1e7d6.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/frontend.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/gallery.1628df47530ab42dafba.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/hotspot.fa04300164c35a866a51.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/load-more.8b46f464e573feab5dd7.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/loop-carousel.f8067ec0c24b628c786e.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/loop.4a16d82b8b5e3e00f25e.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/lottie.e74a53bfa4c0bd939250.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/media-carousel.afbaabb756a7c18ddb09.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/mega-menu-stretch-content.480e081cebe071d683e8.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/mega-menu.b9f434b612d371d24d50.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/menu-title-keyboard-handler.54fb596274a9cc06267d.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/nav-menu.a23fbd67486c5bedf26c.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/nested-carousel.776ab95ca4daa003622e.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/off-canvas.41d355285c19e4440547.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/paypal-button.f4f64e46173f50701949.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/popup.f7b15b2ca565b152bf98.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/portfolio.4cd5da34009c30cb5d70.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/posts.aec59265318492b89cb5.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/product-add-to-cart.51a22e1fbd8f914ab3d5.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/progress-tracker.8cccdda9737c272489fc.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/search-form.b7065999d77832a1b764.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/search.3db30c59360e14bb4448.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/share-buttons.63d984f8c96d1e053bc0.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/slides.c0029640cbdb48199471.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/social.f215e8a3efafbdbeb7ef.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/stripe-button.49130d6eecb5ebc8afbd.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/table-of-contents.339d2b8b27914b2a038a.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/taxonomy-filter.e839f2be32b7ea832b34.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/video-playlist.af20fd9fd8778929829e.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/woocommerce-cart.d0d01530f5be6736b5d2.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/woocommerce-menu-cart.eb61fe086245485310a4.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/woocommerce-my-account.4e940a8b4a52d1c98c5c.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/woocommerce-notices.bcee9b5e1c8f65ac7927.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/js/woocommerce-purchase-summary.3676ccd8c29ef0924b84.bundle.min.js
+- assets/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js
+- assets/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css
+- assets/wp-content/plugins/elementor/assets/css/widget-counter.min.css
+- assets/wp-content/plugins/elementor/assets/css/widget-divider.min.css
+- assets/wp-content/plugins/elementor/assets/css/widget-google_maps.min.css
+- assets/wp-content/plugins/elementor/assets/css/widget-heading.min.css
+- assets/wp-content/plugins/elementor/assets/css/widget-image-carousel.min.css
+- assets/wp-content/plugins/elementor/assets/css/widget-image.min.css
+- assets/wp-content/plugins/elementor/assets/css/widget-video.min.css
+- assets/wp-content/plugins/elementor/assets/js/397f2d183c19202777d6.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/accordion.8b0db5058afeb74622f5.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/alert.b4336601ffdb6086d1b5.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/contact-buttons.e98d0220ce8c38404e7e.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/container-editor-handlers.a2e8e48d28c5544fb183.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/counter.12335f45aaa79d244f24.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/floating-bars.740d06d17cea5cebdb61.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/frontend-modules.min.js
+- assets/wp-content/plugins/elementor/assets/js/frontend.min.js
+- assets/wp-content/plugins/elementor/assets/js/image-carousel.6167d20b95b33386757b.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/lightbox.570c05c5a283cfb6b223.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/nested-accordion.294d40984397351fd0f5.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/nested-tabs.a2401356d329f179475e.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/nested-title-keyboard-handler.2a67d3cc630e11815acc.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/progress.0ea083b809812c0e3aa1.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/section-editor-handlers.53ffedef32043348b99b.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/section-frontend-handlers.d85ab872da118940910d.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/shared-editor-handlers.cacdcbed391abf4b48b0.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/shared-frontend-handlers.03caa53373b56d3bab67.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/tabs.18344b05d8d1ea0702bc.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/text-editor.45609661e409413f1cef.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/text-path.a67c1f3a78d208bc7e1b.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/toggle.2a177a3ef4785d3dfbc5.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/video.86d44e46e43d0807e708.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js
+- assets/wp-content/plugins/elementor/assets/js/wp-audio.c9624cb6e5dc9de86abd.bundle.min.js
+- assets/wp-content/plugins/elementor/assets/lib/dialog/dialog.min.js
+- assets/wp-content/plugins/elementor/assets/lib/e-gallery/css/e-gallery.min.css
+- assets/wp-content/plugins/elementor/assets/lib/e-gallery/js/e-gallery.min.js
+- assets/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css
+- assets/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css
+- assets/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js
+- assets/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.svg
+- assets/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.svg
+- assets/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.svg
+- assets/wp-content/plugins/elementor/assets/lib/jquery-numerator/jquery-numerator.min.js
+- assets/wp-content/plugins/elementor/assets/lib/share-link/share-link.min.js
+- assets/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css
+- assets/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js
+- assets/wp-content/plugins/elementskit-lite/modules/elementskit-icon-pack/assets/css/ekiticons.css
+- assets/wp-content/plugins/elementskit-lite/widgets/init/assets/css/responsive.css
+- assets/wp-content/plugins/elementskit-lite/widgets/init/assets/img/cross-out.svg
+- assets/wp-content/plugins/elementskit-lite/widgets/init/assets/js/elementor.js
+- assets/wp-content/plugins/elementskit-lite/widgets/init/assets/js/widget-scripts.js
+- assets/wp-content/plugins/metform/public/assets/css/metform-ui.css
+- assets/wp-content/plugins/metform/public/assets/css/text-editor.css
+- assets/wp-content/plugins/metform/public/assets/js/app.js
+- assets/wp-content/plugins/metform/public/assets/js/htm.js
+- assets/wp-content/plugins/metform/public/assets/js/widget-forntend.js
+- assets/wp-content/plugins/metform/public/assets/lib/cute-alert/cute-alert.js
+- assets/wp-content/plugins/qi-addons-for-elementor/assets/css/grid.min.css
+- assets/wp-content/plugins/qi-addons-for-elementor/assets/css/helper-parts.min.css
+- assets/wp-content/plugins/qi-addons-for-elementor/assets/css/main.min.css

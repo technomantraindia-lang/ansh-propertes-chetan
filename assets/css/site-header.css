@@ -1,0 +1,317 @@
+/* Shared Ansh Properties header */
+:root {
+  --ansh-gold: #d3a747;
+  --ansh-header-ink: #ffffff;
+  --ansh-header-bg: linear-gradient(180deg, rgba(12, 24, 25, 0.9) 0%, rgba(16, 28, 29, 0.72) 100%);
+  --ansh-header-line: rgba(255, 255, 255, 0.3);
+}
+
+.ansh-site-header,
+.ansh-site-header * {
+  box-sizing: border-box;
+}
+
+.ansh-site-header {
+  position: absolute;
+  z-index: 1000;
+  inset: 0 0 auto;
+  width: 100%;
+  color: var(--ansh-header-ink);
+  background: var(--ansh-header-bg);
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.ansh-header-shell {
+  width: min(100% - 48px, 1570px);
+  margin: 0 auto;
+}
+
+.ansh-header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 96px;
+  border-bottom: 1px solid var(--ansh-header-line);
+}
+
+.ansh-header-logo {
+  display: block;
+  width: 184px;
+  height: auto;
+  max-height: 74px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.16));
+}
+
+.ansh-header-phone {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ansh-header-phone-label {
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.ansh-header-phone-number {
+  color: #fff !important;
+  font-size: 19px;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.28);
+}
+
+.ansh-header-phone-number:hover {
+  color: var(--ansh-gold) !important;
+}
+
+.ansh-header-nav-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 88px;
+}
+
+.ansh-header-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(26px, 3.2vw, 60px);
+  width: 100%;
+}
+
+.ansh-header-nav a,
+.ansh-header-nav summary {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.22);
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.ansh-header-nav a:hover,
+.ansh-header-nav summary:hover,
+.ansh-header-nav a.is-home,
+.ansh-header-nav a[aria-current="page"] {
+  color: var(--ansh-gold);
+}
+
+.ansh-header-dropdown {
+  position: relative;
+}
+
+.ansh-header-dropdown summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.ansh-header-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+
+.ansh-header-dropdown summary::after {
+  content: "";
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 6px solid currentColor;
+}
+
+.ansh-header-dropdown[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.ansh-header-submenu {
+  position: absolute;
+  top: calc(100% + 16px);
+  left: 50%;
+  display: grid;
+  min-width: 205px;
+  padding: 10px;
+  gap: 2px;
+  transform: translateX(-50%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  background: rgba(20, 28, 28, 0.96);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.22);
+}
+
+.ansh-header-submenu a {
+  display: block;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+.ansh-enquire-link {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-width: 184px;
+  min-height: 52px;
+  padding: 12px 21px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 8px;
+  background: linear-gradient(135deg, #c99e42 0%, #dfb65b 100%);
+  color: #fff !important;
+  font-size: 14px !important;
+  box-shadow: 0 7px 16px rgba(0, 0, 0, 0.2);
+  text-transform: uppercase;
+  transition: background 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.ansh-enquire-link:hover {
+  background: linear-gradient(135deg, #dfb65b 0%, #edc974 100%);
+  color: #fff !important;
+  transform: translateY(-1px);
+}
+
+.ansh-enquire-link svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
+  flex: 0 0 auto;
+}
+
+.ansh-header-mobile-toggle {
+  display: none;
+  width: 46px;
+  height: 42px;
+  padding: 9px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 5px;
+  background: var(--ansh-gold);
+  cursor: pointer;
+}
+
+.ansh-header-mobile-toggle span,
+.ansh-header-mobile-toggle::before,
+.ansh-header-mobile-toggle::after {
+  display: block;
+  width: 100%;
+  height: 2px;
+  margin: 4px 0;
+  border-radius: 2px;
+  background: #fff;
+  content: "";
+}
+
+@media (max-width: 1120px) and (min-width: 769px) {
+  .ansh-header-shell {
+    width: min(100% - 32px, 1050px);
+  }
+
+  .ansh-header-nav {
+    gap: 22px;
+  }
+
+  .ansh-header-nav a,
+  .ansh-header-nav summary {
+    font-size: 14px;
+  }
+
+  .ansh-enquire-link {
+    min-width: 158px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ansh-header-shell {
+    width: min(100% - 28px, 540px);
+  }
+
+  .ansh-header-top {
+    min-height: 76px;
+  }
+
+  .ansh-header-logo {
+    width: 145px;
+    max-height: 58px;
+  }
+
+  .ansh-header-phone {
+    display: none;
+  }
+
+  .ansh-header-nav-row {
+    justify-content: flex-end;
+    min-height: 62px;
+  }
+
+  .ansh-header-mobile-toggle {
+    display: block;
+  }
+
+  .ansh-header-nav {
+    position: absolute;
+    top: 138px;
+    right: 14px;
+    left: 14px;
+    display: none;
+    width: auto;
+    padding: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 6px;
+    background: rgba(20, 28, 28, 0.97);
+    box-shadow: 0 16px 30px rgba(0, 0, 0, 0.26);
+  }
+
+  .ansh-site-header.menu-open .ansh-header-nav {
+    display: grid;
+    justify-content: stretch;
+    gap: 0;
+  }
+
+  .ansh-header-nav > a,
+  .ansh-header-nav > .ansh-header-dropdown {
+    width: 100%;
+  }
+
+  .ansh-header-nav > a,
+  .ansh-header-dropdown summary {
+    padding: 13px 12px;
+    font-size: 15px;
+  }
+
+  .ansh-header-submenu {
+    position: static;
+    min-width: 0;
+    padding: 0 0 4px 12px;
+    transform: none;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .ansh-header-submenu a {
+    padding: 9px 12px;
+    font-size: 14px;
+  }
+
+  .ansh-header-nav .ansh-enquire-link {
+    width: 100%;
+    margin-top: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ansh-header-nav a,
+  .ansh-header-nav summary {
+    transition: none;
+  }
+}

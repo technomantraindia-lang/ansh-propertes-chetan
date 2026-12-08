@@ -1,0 +1,120 @@
+/* About page trust cards: keep the icon and title on one clear row. */
+.elementor-element-50f9f3d8 {
+  display: grid !important;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.elementor-element-50f9f3d8 > .elementor-widget-icon-box {
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 14px 14px 15px !important;
+  border: 1px solid rgba(24, 47, 75, 0.12);
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 5px 16px rgba(24, 47, 75, 0.04);
+}
+
+.elementor-element-50f9f3d8 > .elementor-widget-icon-box .elementor-icon-box-wrapper {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  align-items: center;
+  column-gap: 14px;
+  row-gap: 3px;
+  text-align: left;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+.elementor-element-50f9f3d8 > .elementor-widget-icon-box .elementor-icon-box-icon {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  align-self: start;
+  width: 58px;
+  margin: 0 !important;
+}
+
+.elementor-element-50f9f3d8 > .elementor-widget-icon-box .elementor-icon-box-icon .elementor-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  margin: 0;
+  border-radius: 50%;
+  background: #d3a747;
+  color: #fff;
+}
+
+.elementor-element-50f9f3d8 > .elementor-widget-icon-box .elementor-icon-box-icon svg,
+.elementor-element-50f9f3d8 > .elementor-widget-icon-box .elementor-icon-box-icon i {
+  width: 27px;
+  height: 27px;
+  color: #fff;
+  fill: currentColor;
+}
+
+.elementor-element-50f9f3d8 > .elementor-widget-icon-box .elementor-icon-box-content {
+  display: contents;
+}
+
+.elementor-element-50f9f3d8 > .elementor-widget-icon-box .elementor-icon-box-title {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0 !important;
+  align-self: end;
+  color: #102544;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.elementor-element-50f9f3d8 > .elementor-widget-icon-box .elementor-icon-box-description {
+  grid-column: 2;
+  grid-row: 2;
+  margin: 0 !important;
+  padding: 0 !important;
+  align-self: start;
+  color: #23364e;
+  font-size: 15px;
+  line-height: 1.48;
+}
+
+@media (min-width: 769px) {
+  .elementor-element-50f9f3d8 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .elementor-element-50f9f3d8 {
+    gap: 13px;
+  }
+
+  .elementor-element-50f9f3d8 > .elementor-widget-icon-box {
+    padding: 14px 13px 15px !important;
+  }
+
+  .elementor-element-50f9f3d8 > .elementor-widget-icon-box .elementor-icon-box-title {
+    font-size: 16px;
+  }
+
+  .elementor-element-50f9f3d8 > .elementor-widget-icon-box .elementor-icon-box-description {
+    font-size: 14.5px;
+  }
+}
+
+@media (max-width: 768px) {
+  .elementor-element-50f9f3d8 > .elementor-element-54237693,
+  .elementor-element-50f9f3d8 > .elementor-element-49989734,
+  .elementor-element-50f9f3d8 > .elementor-element-4dc9a5d9 {
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .elementor-element-50f9f3d8 > .elementor-element-49989734 .elementor-heading-title,
+  .elementor-element-50f9f3d8 > .elementor-element-4dc9a5d9 p {
+    text-align: center !important;
+  }
+}
